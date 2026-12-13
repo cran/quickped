@@ -1,0 +1,34 @@
+Package: quickped
+Title: Interactive Pedigree Creation and Analysis
+Version: 4.6.0.1
+Authors@R: 
+    person("Magnus Dehli", "Vigeland", , "m.d.vigeland@medisin.uio.no",
+           role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-9134-4962"))
+Description: A 'shiny' application for creating, editing and plotting
+    pedigrees, described in Vigeland (2022) <doi:10.1186/s12859-022-04759-y>.
+    Pedigrees can be built interactively or imported from text files, and
+    exported as images, pedigree files or R code. Relatedness analyses
+    include kinship and identity coefficients, verbal descriptions of
+    relationships and relatedness triangle plots. The application is
+    built on the 'pedsuite' packages for pedigree analysis.
+License: GPL-3
+URL: https://magnusdv.shinyapps.io/quickped/,
+        https://github.com/magnusdv/quickped
+BugReports: https://github.com/magnusdv/quickped/issues
+Depends: R (>= 4.2.0)
+Imports: ggplot2, ggrepel, glue, lubridate, pedtools (>= 2.10.0), ribd,
+        shiny (>= 1.14.0), shinyBS, shinyjs, verbalisr (>= 0.7.2),
+        writexl
+Encoding: UTF-8
+Language: en-GB
+Config/roxygen2/version: 8.1.1
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+NeedsCompilation: no
+Packaged: 2026-11-20 09:33:50 UTC; magnu
+Author: Magnus Dehli Vigeland [aut, cre] (ORCID:
+    <https://orcid.org/0000-0002-9134-4962>)
+Maintainer: Magnus Dehli Vigeland <m.d.vigeland@medisin.uio.no>
+Repository: CRAN
+Date/Publication: 2026-12-13 13:20:02 UTC
